@@ -1,2 +1,0 @@
-# The intricacies of the Multiplayer option and why it should be considered for your next Game
-![hi](https://raw.githubusercontent.com/sjbarlas/Data-Insights/master/data_1/App%20Multiplayer%20Options.png)
